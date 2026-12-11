@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/icy_salmon_8047), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Heavy Lifters](./practice/sql/the-heavy-lifters) | SQL | Hard | 2026-09-03 |
 | [User Age Ranking](./practice/sql/user-age-ranking) | SQL | Medium | 2026-05-26 |
 | [Top Frameworks by Accuracy](./practice/sql/top-frameworks-by-accuracy) | SQL | Hard | 2026-05-21 |
 | [Top Revenue Products H1](./practice/sql/top-revenue-products-h1) | SQL | Medium | 2026-05-21 |
