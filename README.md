@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/icy_salmon_8047), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Customer Full Name Concat](./practice/spark/customer-full-name-concat) | Spark | Medium | 2026-12-11 |
 | [Blast Radius](./practice/sql/blast-radius) | SQL | Hard | 2026-12-11 |
 | [The Rolling Peak](./practice/python/the-rolling-peak) | Python | Medium | 2026-10-28 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-09-29 |
