@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/icy_salmon_8047), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Top 10 Slowest Endpoints](./practice/sql/top-10-slowest-endpoints) | SQL | Medium | 2026-05-14 |
 | [Top 100 Batch Jobs Total Output](./practice/sql/top-100-batch-jobs-total-output) | SQL | Easy | 2026-05-14 |
 | [Top 10 Batch Jobs](./practice/sql/top-10-batch-jobs) | SQL | Medium | 2026-05-13 |
 | [Who Moved the Needle](./practice/sql/who-moved-the-needle) | SQL | Medium | 2026-05-12 |
