@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/icy_salmon_8047), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Top Revenue Products H1](./practice/sql/top-revenue-products-h1) | SQL | Medium | 2026-05-21 |
 | [Top 3 Revenue Months](./practice/sql/top-3-revenue-months) | SQL | Easy | 2026-05-21 |
 | [Top Percentile Spenders](./practice/sql/top-percentile-spenders) | SQL | Hard | 2026-05-18 |
 | [Top 2 Ad Campaigns by Spend](./practice/sql/top-2-ad-campaigns-by-spend) | SQL | Easy | 2026-05-18 |
