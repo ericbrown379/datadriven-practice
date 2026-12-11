@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/icy_salmon_8047), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Blast Radius](./practice/sql/blast-radius) | SQL | Hard | 2026-12-11 |
 | [The Rolling Peak](./practice/python/the-rolling-peak) | Python | Medium | 2026-10-28 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-09-29 |
 | [The Heavy Lifters](./practice/sql/the-heavy-lifters) | SQL | Hard | 2026-09-03 |
