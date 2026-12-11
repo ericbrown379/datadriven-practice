@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/icy_salmon_8047), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Top 10 Batch Jobs](./practice/sql/top-10-batch-jobs) | SQL | Medium | 2026-05-13 |
 | [Who Moved the Needle](./practice/sql/who-moved-the-needle) | SQL | Medium | 2026-05-12 |
 | [Peak Concurrent Batch Jobs](./practice/sql/peak-concurrent-batch-jobs) | SQL | Medium | 2026-05-08 |
 | [10 Lowest Uptime Services](./practice/sql/10-lowest-uptime-services) | SQL | Medium | 2026-05-08 |
