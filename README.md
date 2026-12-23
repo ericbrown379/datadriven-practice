@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/icy_salmon_8047), committe
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [The Unclaimed](./practice/spark/the-unclaimed) | Spark | Hard | 2026-12-11 |
-| [Customer Full Name Concat](./practice/spark/customer-full-name-concat) | Spark | Medium | 2026-12-11 |
+| [First Name Basis](./practice/spark/first-name-basis) | Spark | Medium | 2026-12-11 |
 | [Blast Radius](./practice/sql/blast-radius) | SQL | Hard | 2026-12-11 |
 | [A Good Run](./practice/python/a-good-run) | Python | Medium | 2026-10-28 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-09-29 |
