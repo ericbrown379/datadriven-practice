@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/icy_salmon_8047), committe
 | [First Name Basis](./practice/spark/first-name-basis) | Spark | Medium | 2026-12-11 |
 | [Blast Radius](./practice/sql/blast-radius) | SQL | Hard | 2026-12-11 |
 | [A Good Run](./practice/python/a-good-run) | Python | Medium | 2026-10-28 |
-| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-09-29 |
+| [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-09-29 |
 | [The Heavy Lifters](./practice/sql/the-heavy-lifters) | SQL | Hard | 2026-09-03 |
 | [User Age Ranking](./practice/sql/user-age-ranking) | SQL | Medium | 2026-05-26 |
 | [Top Frameworks by Accuracy](./practice/sql/top-frameworks-by-accuracy) | SQL | Hard | 2026-05-21 |
