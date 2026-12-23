@@ -14,7 +14,7 @@ Scored work from [DataDriven](https://datadriven.io/u/icy_salmon_8047), committe
 | [A Good Run](./practice/python/a-good-run) | Python | Medium | 2026-10-28 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-09-29 |
 | [The Heavy Lifters](./practice/sql/the-heavy-lifters) | SQL | Hard | 2026-09-03 |
-| [User Age Ranking](./practice/sql/user-age-ranking) | SQL | Medium | 2026-05-26 |
+| [Age Before Beauty](./practice/sql/age-before-beauty) | SQL | Medium | 2026-05-26 |
 | [Top Frameworks by Accuracy](./practice/sql/top-frameworks-by-accuracy) | SQL | Hard | 2026-05-21 |
 | [Top Revenue Products H1](./practice/sql/top-revenue-products-h1) | SQL | Medium | 2026-05-21 |
 | [Top 3 Revenue Months](./practice/sql/top-3-revenue-months) | SQL | Easy | 2026-05-21 |
