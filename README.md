@@ -11,7 +11,7 @@ Scored work from [DataDriven](https://datadriven.io/u/icy_salmon_8047), committe
 | [The Unclaimed](./practice/spark/the-unclaimed) | Spark | Hard | 2026-12-11 |
 | [Customer Full Name Concat](./practice/spark/customer-full-name-concat) | Spark | Medium | 2026-12-11 |
 | [Blast Radius](./practice/sql/blast-radius) | SQL | Hard | 2026-12-11 |
-| [The Rolling Peak](./practice/python/the-rolling-peak) | Python | Medium | 2026-10-28 |
+| [A Good Run](./practice/python/a-good-run) | Python | Medium | 2026-10-28 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-09-29 |
 | [The Heavy Lifters](./practice/sql/the-heavy-lifters) | SQL | Hard | 2026-09-03 |
 | [User Age Ranking](./practice/sql/user-age-ranking) | SQL | Medium | 2026-05-26 |
