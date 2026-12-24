@@ -19,7 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/icy_salmon_8047), committe
 | [Top Revenue Products H1](./practice/sql/top-revenue-products-h1) | SQL | Medium | 2026-05-21 |
 | [Top 3 Revenue Months](./practice/sql/top-3-revenue-months) | SQL | Easy | 2026-05-21 |
 | [The Price of Loyalty](./practice/sql/the-price-of-loyalty) | SQL | Hard | 2026-05-18 |
-| [Top 2 Ad Campaigns by Spend](./practice/sql/top-2-ad-campaigns-by-spend) | SQL | Easy | 2026-05-18 |
+| [Top Billing](./practice/sql/top-billing) | SQL | Easy | 2026-05-18 |
 | [Top 10 Slowest Endpoints](./practice/sql/top-10-slowest-endpoints) | SQL | Medium | 2026-05-14 |
 | [Room for Giants](./practice/sql/room-for-giants) | SQL | Easy | 2026-05-14 |
 | [Room to Run](./practice/sql/room-to-run) | SQL | Medium | 2026-05-13 |
