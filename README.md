@@ -24,7 +24,7 @@ Scored work from [DataDriven](https://datadriven.io/u/icy_salmon_8047), committe
 | [Room for Giants](./practice/sql/room-for-giants) | SQL | Easy | 2026-05-14 |
 | [Room to Run](./practice/sql/room-to-run) | SQL | Medium | 2026-05-13 |
 | [Who Moved the Needle](./practice/sql/who-moved-the-needle) | SQL | Medium | 2026-05-12 |
-| [Peak Concurrent Batch Jobs](./practice/sql/peak-concurrent-batch-jobs) | SQL | Medium | 2026-05-08 |
+| [Every Last Worker](./practice/sql/every-last-worker) | SQL | Medium | 2026-05-08 |
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-05-08 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-05-05 |
 
