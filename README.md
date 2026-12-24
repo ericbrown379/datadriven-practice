@@ -15,7 +15,7 @@ Scored work from [DataDriven](https://datadriven.io/u/icy_salmon_8047), committe
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-09-29 |
 | [The Heavy Lifters](./practice/sql/the-heavy-lifters) | SQL | Hard | 2026-09-03 |
 | [Age Before Beauty](./practice/sql/age-before-beauty) | SQL | Medium | 2026-05-26 |
-| [Top Frameworks by Accuracy](./practice/sql/top-frameworks-by-accuracy) | SQL | Hard | 2026-05-21 |
+| [Good Bloodlines](./practice/sql/good-bloodlines) | SQL | Hard | 2026-05-21 |
 | [Judged by June](./practice/sql/judged-by-june) | SQL | Medium | 2026-05-21 |
 | [High Season](./practice/sql/high-season) | SQL | Easy | 2026-05-21 |
 | [The Price of Loyalty](./practice/sql/the-price-of-loyalty) | SQL | Hard | 2026-05-18 |
