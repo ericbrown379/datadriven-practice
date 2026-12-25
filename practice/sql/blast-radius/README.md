@@ -1,6 +1,6 @@
 # Blast Radius
 
-*When deploys fail, how bad is the blast radius?*
+*Rolling it back ate the afternoon*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/blast_radius)
 
