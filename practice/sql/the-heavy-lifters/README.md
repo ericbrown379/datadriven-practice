@@ -1,6 +1,6 @@
 # The Heavy Lifters
 
-*In some categories, a handful of big orders carry the rest.*
+*Big spenders keep these shelves standing*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_heavy_lifters)
 
