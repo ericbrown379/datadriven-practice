@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/icy_salmon_8047), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Long Run](./practice/python/the-long-run) | Python | Medium | 2026-12-26 |
 | [The Unclaimed](./practice/spark/the-unclaimed) | Spark | Hard | 2026-12-11 |
 | [First Name Basis](./practice/spark/first-name-basis) | Spark | Medium | 2026-12-11 |
 | [Blast Radius](./practice/sql/blast-radius) | SQL | Hard | 2026-12-11 |
