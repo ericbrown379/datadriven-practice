@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/icy_salmon_8047), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Three Crowns](./practice/spark/three-crowns) | Spark | Medium | 2026-12-28 |
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-12-28 |
 | [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-12-28 |
 | [Until Further Notice](./practice/python/until-further-notice) | Python | Easy | 2026-12-26 |
