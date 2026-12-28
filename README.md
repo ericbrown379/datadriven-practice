@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/icy_salmon_8047), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Listeners](./practice/python/the-listeners) | Python | Hard | 2026-12-28 |
 | [The Loudest Hour](./practice/python/the-loudest-hour) | Python | Easy | 2026-12-28 |
 | [Between the Spaces](./practice/spark/between-the-spaces) | Spark | Medium | 2026-12-28 |
 | [Three Crowns](./practice/spark/three-crowns) | Spark | Medium | 2026-12-28 |
