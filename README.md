@@ -19,7 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/icy_salmon_8047), committe
 | [Age Before Beauty](./practice/sql/age-before-beauty) | SQL | Medium | 2026-05-26 |
 | [Good Bloodlines](./practice/sql/good-bloodlines) | SQL | Hard | 2026-05-21 |
 | [Judged by June](./practice/sql/judged-by-june) | SQL | Medium | 2026-05-21 |
-| [High Season](./practice/sql/high-season) | SQL | Easy | 2026-05-21 |
+| [High Season](./practice/sql/high-season) | SQL | Medium | 2026-05-21 |
 | [The Price of Loyalty](./practice/sql/the-price-of-loyalty) | SQL | Hard | 2026-05-18 |
 | [Top Billing](./practice/sql/top-billing) | SQL | Easy | 2026-05-18 |
 | [Please Hold](./practice/sql/please-hold) | SQL | Medium | 2026-05-14 |
