@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/icy_salmon_8047), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Well Read](./practice/python/well-read) | Python | Hard | 2026-12-30 |
 | [A Cut Above](./practice/sql/a-cut-above) | SQL | Easy | 2026-12-30 |
 | [A Cut Above](./practice/spark/a-cut-above) | Spark | Easy | 2026-12-30 |
 | [The Listeners](./practice/python/the-listeners) | Python | Hard | 2026-12-28 |
