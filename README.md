@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/icy_salmon_8047), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Address Surgeon](./practice/python/the-address-surgeon) | Python | Hard | 2026-12-31 |
 | [A Crowd of One](./practice/spark/a-crowd-of-one) | Spark | Medium | 2026-12-31 |
 | [Well Read](./practice/python/well-read) | Python | Hard | 2026-12-30 |
 | [A Cut Above](./practice/sql/a-cut-above) | SQL | Easy | 2026-12-30 |
