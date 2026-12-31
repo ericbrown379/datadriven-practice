@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/icy_salmon_8047), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Shifting Clouds](./practice/spark/shifting-clouds) | Spark | Medium | 2026-12-31 |
 | [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-12-31 |
 | [The Address Surgeon](./practice/python/the-address-surgeon) | Python | Hard | 2026-12-31 |
 | [A Crowd of One](./practice/spark/a-crowd-of-one) | Spark | Medium | 2026-12-31 |
