@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/icy_salmon_8047), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Fresh Trouble](./practice/spark/fresh-trouble) | Spark | Medium | 2026-12-31 |
 | [Fresh Trouble](./practice/sql/fresh-trouble) | SQL | Medium | 2026-12-31 |
 | [Shifting Clouds](./practice/spark/shifting-clouds) | Spark | Medium | 2026-12-31 |
 | [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-12-31 |
