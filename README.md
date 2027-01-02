@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/icy_salmon_8047), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Round and Round They Go](./practice/python/round-and-round-they-go) | Python | Medium | 2027-01-02 |
 | [Fresh Trouble](./practice/spark/fresh-trouble) | Spark | Medium | 2026-12-31 |
 | [Fresh Trouble](./practice/sql/fresh-trouble) | SQL | Medium | 2026-12-31 |
 | [Shifting Clouds](./practice/spark/shifting-clouds) | Spark | Medium | 2026-12-31 |
