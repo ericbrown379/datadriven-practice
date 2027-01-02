@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/icy_salmon_8047), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Unmatched](./practice/spark/the-unmatched) | Spark | Easy | 2027-01-02 |
 | [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2027-01-02 |
 | [Round and Round They Go](./practice/python/round-and-round-they-go) | Python | Medium | 2027-01-02 |
 | [Fresh Trouble](./practice/spark/fresh-trouble) | Spark | Medium | 2026-12-31 |
